@@ -4,8 +4,8 @@
     "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/html@^1.0.7": "1.0.7",
     "jsr:@std/internal@^1.0.12": "1.0.14",
-    "npm:markdown-it-anchor@10": "10.0.0_markdown-it@15.0.3",
-    "npm:markdown-it@^15.0.3": "15.0.3"
+    "npm:markdown-it-anchor@10": "10.0.0_markdown-it@15.3.0",
+    "npm:markdown-it@^15.2.2": "15.3.0"
   },
   "jsr": {
     "@std/assert@1.0.19": {
@@ -35,27 +35,27 @@
     "@types/mdurl@2.0.0": {
       "integrity": "sha512-RGdgjQUZba5p6QEFAVx2OGb8rQDL/cPRG7GiedRzMcJ1tYnUANBncjbSB1NRGwbvjcPeikRABz2nshyPk1bhWg=="
     },
-    "argparse@3.0.3": {
-      "integrity": "sha512-Sn98ftV3KfsO8xfLPHG6oT8y+b0yvbrLgZjgPDXsharNY15tTAjqIsIju4S32nl6/iEUNNE4v+yL2Zhm8ooP3w=="
+    "argparse@3.0.5": {
+      "integrity": "sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw=="
     },
     "entities@8.1.0": {
       "integrity": "sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA=="
     },
-    "linkify-it@6.1.0": {
-      "integrity": "sha512-wJ/TwpSDTLepCrQoYWYIExIKg5Zchex2Nn5yk2mFnB+6PtdkHtyLx742md9csRjjOnGkKIS/RrbY7l8D6gT9Vw==",
+    "linkify-it@6.1.3": {
+      "integrity": "sha512-yHcxDqYLKH1zUtGzqWti7aIGCwT5urnngD8wAiVsy8MV/xNobpxs9hHORUta9rG8+H9XZzszA8hs9rOlGNGeCA==",
       "dependencies": [
         "uc.micro"
       ]
     },
-    "markdown-it-anchor@10.0.0_markdown-it@15.0.3": {
+    "markdown-it-anchor@10.0.0_markdown-it@15.3.0": {
       "integrity": "sha512-Q8g7Z6OBdH3eXF0lujFqukIxUvgCDZcjzCrJxmD6QiEzU1HWR9fVN+Bf6gxmM+0yrPFs+jUw8gNjLmUQqt6Eew==",
       "dependencies": [
         "@types/markdown-it",
         "markdown-it"
       ]
     },
-    "markdown-it@15.0.3": {
-      "integrity": "sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==",
+    "markdown-it@15.3.0": {
+      "integrity": "sha512-phuQb7yf3trNLSuYOVjh21ELavvwouTD9jFqxvgY4VzYdWbcv0v2icOe4ewmcmTvl4phVxDFJorfIZBa7mMjlQ==",
       "dependencies": [
         "argparse",
         "entities",
@@ -81,7 +81,7 @@
       "jsr:@std/assert@^1.0.19",
       "jsr:@std/html@^1.0.7",
       "npm:markdown-it-anchor@10",
-      "npm:markdown-it@^15.0.3"
+      "npm:markdown-it@^15.2.2"
     ]
   }
 }
